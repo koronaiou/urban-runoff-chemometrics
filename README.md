@@ -289,8 +289,7 @@ for discrimination by construction.
 
 ## Licence
 
-Code is released under the MIT Licence — see `LICENSE`. Data files are released
-under [CC BY 4.0 / as specified by the corresponding author].
+Code is released under the MIT Licence — see `LICENSE`. Data files are released under the Creative Commons Attribution 4.0 International Licence (CC BY 4.0).
 
 ## Citation
 
